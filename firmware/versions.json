@@ -84,14 +84,17 @@
     "2026.11.26"
   ],
   "PhotoFrame_reTerminal_E1002": [
+    "2.22.1",
     "2.22.0",
     "2.20.1"
   ],
   "PhotoFrame_reTerminal_E1003": [
+    "2.22.1",
     "2.22.0",
     "2.20.1"
   ],
   "PhotoFrame_reTerminal_E1004": [
+    "2.22.1",
     "2.22.0",
     "2.20.1"
   ],
@@ -120,15 +123,19 @@
     "2026.11.26"
   ],
   "SenseCraft_HMI_E1001": [
+    "2.0.1",
     "1.1.5"
   ],
   "SenseCraft_HMI_E1002": [
+    "2.0.1",
     "1.1.5"
   ],
   "SenseCraft_HMI_E1003": [
+    "2.0.1",
     "1.1.5"
   ],
   "SenseCraft_HMI_E1004": [
+    "2.0.1",
     "1.1.5"
   ],
   "SenseCraft_HMI_EE02_P133_SP6": [
